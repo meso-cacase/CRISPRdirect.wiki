@@ -29,7 +29,7 @@
 
 #### [2017-11-30] Database added
 
-- [Full list of added CyanoBase genomes](https://gist.github.com/meso-cacase/ef314e1e2ac4399fe20cd50fec77ce24)
+- [Full list of added CyanoBase genomes](https://github.com/meso-cacase/CRISPRdirect/wiki/CyanoBase)
 
 #### [2017-11-08] Database added
 
