@@ -1,3 +1,7 @@
+#### [2020-11-02] Database added
+
+- Paroedura picta genome, Ppicta_assembly_v1 (Mar, 2018)
+
 #### [2018-09-02] Database added
 
 - Aedes aegypti genome, AaegL5 (Jun, 2017)
