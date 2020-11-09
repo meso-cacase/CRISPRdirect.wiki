@@ -1,3 +1,9 @@
+#### [2020-11-07] Database added
+
+- Mouse genome, GRCm39/mm39 (Jun, 2020)
+- Aspergillus luchuensis str. RIB 2604 genome, AspL_2604
+- Aspergillus kawachii genome, IFO 4308 (Nov, 2011)
+
 #### [2020-11-02] Database added
 
 - Paroedura picta genome, Ppicta_assembly_v1 (Mar, 2018)
