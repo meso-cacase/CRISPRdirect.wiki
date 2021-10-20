@@ -1,3 +1,9 @@
+#### [2021-10-20] Database added
+
+- Paroedura picta genome, Ppicta_v2.0 (Sep, 2021)
+- Xenopus laevis genome, XenBase/NCBI 9.2
+- Xenopus tropicalis genome, XenBase/UCB 10.0
+
 #### [2020-11-07] Database added
 
 - Mouse genome, GRCm39/mm39 (Jun, 2020)
